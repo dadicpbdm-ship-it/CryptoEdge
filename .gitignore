@@ -1,53 +1,56 @@
 # Dependencies
 node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Build outputs
+.next/
 dist/
 build/
-.next/
-out/
+*.egg-info/
+.eggs/
+
+# Environment variables
 .env
-.env.*
+.env.local
+.env.*.local
 !.env.example
 
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.cache
-nosetests.xml
-coverage.xml
-*.protoc
-.mypy_cache/
-.pytest_cache/
-
-# Docker
-.docker/
-
-# IDEs
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*.DS_Store
+Thumbs.db
 
 # Logs
 logs/
 *.log
-logs.txt
-out.txt
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# System
-.DS_Store
-Thumbs.db
+# Docker
+docker-compose.override.yml
 
 # Database
-db/data/
-*.db
+*.sqlite
 *.sqlite3
+
+# Testing
+coverage/
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Misc
+.turbo/
+.vercel/
+.netlify/

@@ -1,0 +1,8 @@
+{
+  "name": "@cryptoedge/tsconfig-base",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shared TypeScript configuration for CryptoEdge platform",
+  "main": "tsconfig.json",
+  "files": ["tsconfig.json"]
+}
